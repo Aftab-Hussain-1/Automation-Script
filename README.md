@@ -1,4 +1,4 @@
-# Task Automation Script (CodeAlpha - Task 3)
+Automation Script 
 
 A menu-driven Python script that automates three common repetitive tasks in one program.
 
